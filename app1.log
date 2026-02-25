@@ -1,0 +1,6 @@
+INFO: Application started
+INFO: Connecting to database
+ERROR: Database connection failed
+WARNING: Low memory
+Error: Invalid user input
+INFO: Application stopped
